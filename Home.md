@@ -30,11 +30,11 @@ To install and run Factory Monitor, the system must meet the following requireme
 
 # Hardware Requirements:
 
-Processor: Intel 3.0 GHz or higher
+* Processor: Intel 3.0 GHz or higher
 
-Memory: 100 MB RAM or more
+* Memory: 100 MB RAM or more
 
-Storage: At least 100 MB of available hard drive space
+* Storage: At least 100 MB of available hard drive space
 
 # Additional Software:
 
